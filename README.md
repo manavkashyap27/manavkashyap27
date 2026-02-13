@@ -1,26 +1,22 @@
 ## Hi there 👋
 
 
-🔭 I’m currently studying at
+## 🔭 I’m currently studying at
 Guru Gobind Singh Indraprastha University – University School of Information & Communication Technology (USICT)
 
-🌱 I’m currently learning
+## 🌱 I’m currently learning
 Data Structures & Algorithms in C++, problem-solving techniques, and Artificial Intelligence & Machine Learning concepts.
 
-👯 I’m looking to collaborate on
+## 👯 I’m looking to collaborate on
 AI/ML projects, competitive programming, hackathons, and impactful tech innovations.
 
-🤔 I’m looking for help with
+## 🤔 I’m looking for help with
 Advanced DSA patterns, optimizing algorithms, and implementing ML models in real-world applications.
 
-💬 Ask me about
+## 💬 Ask me about
 C++ problem solving, AI/ML basics, hackathon strategy, fitness discipline, and swimming 🏊‍♂️
 
-📫 How to reach me:
-LinkedIn: [[Your LinkedIn link]](https://www.linkedin.com/in/manav-kashyap-8534a828a/)
-Email: manavkashyap697@gmail.com
-
-⚡ Fun fact:
+## ⚡ Fun fact:
 State-level swimmer 🏅 who treats coding like training — consistency beats motivation.
 
 
